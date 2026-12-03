@@ -1,0 +1,10 @@
+Inter, Prata and Niconne are licensed under the SIL Open Font License 1.1
+and are redistributed here unmodified from Google Fonts (latin subset, woff2).
+  Inter   https://fonts.google.com/specimen/Inter
+  Prata   https://fonts.google.com/specimen/Prata
+  Niconne https://fonts.google.com/specimen/Niconne
+
+"Tempting" (the script shown in the client's reference) is NOT included:
+it is distributed as a personal-use demo and needs a commercial licence.
+Once licensed, drop the font file in this folder and enable the @font-face
+block marked "Tempting" in assets/css/styles.css.
