@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahagun — The ground you build a life on</title>
+  <meta name="description" content="Mahagun develops residential and commercial addresses planned for the long view: land chosen with care, light designed in, delivery kept.">
+  <meta name="theme-color" content="#dfedff">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/prata-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Illustration library -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="pA-a" x="69" y="34" width="15" height="14" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="9" height="8" class="w-c"/></pattern>
+      <pattern id="pA-b" x="136" y="16" width="19" height="10" patternUnits="userSpaceOnUse"><rect x="4" y="2.5" width="11" height="5.5" class="w-i"/></pattern>
+      <pattern id="pA-c" x="232" y="68" width="52" height="12" patternUnits="userSpaceOnUse"><rect x="7" y="3.5" width="38" height="5" class="w-c"/></pattern>
+      <pattern id="pA-d" x="46" y="168" width="40" height="32" patternUnits="userSpaceOnUse"><rect x="6" y="9" width="28" height="14" class="w-p"/></pattern>
+      <pattern id="pS-a" x="154" y="60" width="20" height="16" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="12" height="8" class="w-c"/></pattern>
+      <pattern id="pS-b" x="24" y="92" width="28" height="18" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="18" height="8" class="w-i"/></pattern>
+      <pattern id="pX-a" x="199" y="33" width="15" height="14" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="9" height="8" class="w-c"/></pattern>
+      <pattern id="pX-b" x="36" y="58" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M10 0V20M0 10H20" class="w-grid"/></pattern>
+    </defs>
+
+    <symbol id="fig-aster" viewBox="0 0 320 220">
+      <rect x="66" y="30" width="60" height="170" class="b-c s-c"/>
+      <rect x="66" y="30" width="60" height="170" fill="url(#pA-a)"/>
+      <rect x="232" y="62" width="52" height="138" class="b-p s-c"/>
+      <rect x="232" y="62" width="52" height="138" fill="url(#pA-c)"/>
+      <rect x="136" y="12" width="76" height="188" class="b-p s-i"/>
+      <rect x="136" y="12" width="76" height="188" fill="url(#pA-b)"/>
+      <line x1="136" y1="20" x2="212" y2="20" class="l-i"/>
+      <rect x="159" y="36" width="11" height="5.5" class="lit"/>
+      <rect x="178" y="66" width="11" height="5.5" class="lit"/>
+      <rect x="140" y="96" width="11" height="5.5" class="lit"/>
+      <rect x="197" y="126" width="11" height="5.5" class="lit"/>
+      <rect x="46" y="168" width="240" height="32" class="b-i"/>
+      <rect x="46" y="168" width="240" height="32" fill="url(#pA-d)"/>
+      <line x1="0" y1="200" x2="320" y2="200" class="l-i"/>
+    </symbol>
+
+    <symbol id="fig-solace" viewBox="0 0 320 220">
+      <rect x="150" y="56" width="130" height="144" class="b-c s-c"/>
+      <rect x="150" y="56" width="130" height="144" fill="url(#pS-a)"/>
+      <rect x="24" y="92" width="140" height="108" class="b-p s-i"/>
+      <rect x="24" y="92" width="140" height="108" fill="url(#pS-b)"/>
+      <path d="M16 110H172M16 128H172M16 146H172M16 164H172" class="l-i"/>
+      <rect x="72" y="164" width="28" height="36" class="b-i"/>
+      <rect x="33" y="97" width="18" height="8" class="lit"/>
+      <rect x="117" y="97" width="18" height="8" class="lit"/>
+      <circle cx="290" cy="182" r="13" class="s-i"/>
+      <line x1="290" y1="195" x2="290" y2="200" class="l-i"/>
+      <line x1="0" y1="200" x2="320" y2="200" class="l-i"/>
+    </symbol>
+
+    <symbol id="fig-cedar" viewBox="0 0 320 220">
+      <rect x="20" y="112" width="84" height="88" class="b-p s-i"/>
+      <path d="M12 112L62 70L112 112Z" class="b-p s-i"/>
+      <rect x="52" y="150" width="20" height="50" class="b-i"/>
+      <rect x="32" y="126" width="16" height="16" class="s-i"/>
+      <rect x="76" y="126" width="16" height="16" class="s-i"/>
+      <rect x="118" y="112" width="84" height="88" class="b-i"/>
+      <path d="M110 112L160 62L210 112Z" class="b-i"/>
+      <rect x="150" y="150" width="20" height="50" class="b-p"/>
+      <rect x="130" y="126" width="16" height="16" class="b-p"/>
+      <rect x="174" y="126" width="16" height="16" class="b-p"/>
+      <rect x="184" y="74" width="8" height="20" class="b-i"/>
+      <rect x="216" y="112" width="84" height="88" class="b-p s-i"/>
+      <path d="M208 112L258 70L308 112Z" class="b-p s-i"/>
+      <rect x="248" y="150" width="20" height="50" class="b-i"/>
+      <rect x="228" y="126" width="16" height="16" class="s-i"/>
+      <rect x="272" y="126" width="16" height="16" class="s-i"/>
+      <path d="M0 184H20M104 184H118M202 184H216M300 184H320" class="l-i"/>
+      <circle cx="10" cy="170" r="10" class="s-i"/>
+      <line x1="10" y1="180" x2="10" y2="200" class="l-i"/>
+      <circle cx="312" cy="168" r="11" class="s-i"/>
+      <line x1="312" y1="179" x2="312" y2="200" class="l-i"/>
+      <line x1="0" y1="200" x2="320" y2="200" class="l-i"/>
+    </symbol>
+
+    <symbol id="fig-assembly" viewBox="0 0 320 220">
+      <rect x="196" y="30" width="60" height="140" class="b-c s-c"/>
+      <rect x="196" y="30" width="60" height="140" fill="url(#pX-a)"/>
+      <rect x="36" y="58" width="180" height="142" class="b-p s-i"/>
+      <rect x="36" y="58" width="180" height="142" fill="url(#pX-b)"/>
+      <line x1="26" y1="58" x2="276" y2="58" class="l-i"/>
+      <rect x="216" y="90" width="52" height="34" class="b-i"/>
+      <rect x="106" y="168" width="40" height="32" class="b-i"/>
+      <line x1="0" y1="200" x2="320" y2="200" class="l-i"/>
+    </symbol>
+
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1.5 8h12M8.5 3l5 5-5 5"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 16 16"><path d="M14.5 8h-12M7.5 3l-5 5 5 5"/></symbol>
+  </svg>
+
+  <header class="hdr" data-header>
+    <a class="logo hdr__logo" href="#top" data-logo aria-label="Mahagun, back to top">
+      <span class="logo__word" aria-hidden="true">Mahagun</span>
+      <span class="logo__rule" aria-hidden="true"></span>
+    </a>
+    <nav class="hdr__nav" aria-label="Primary">
+      <a class="navlink" href="#portfolio">Portfolio</a>
+      <a class="navlink" href="#approach">Approach</a>
+      <a class="navlink" href="#residences">Residences</a>
+      <a class="navlink" href="#voices">Voices</a>
+    </nav>
+    <a class="btn btn--ink btn--sm hdr__cta" href="#contact">Enquire</a>
+    <button class="hdr__burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
+      <span class="sr-only">Menu</span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" data-menu hidden>
+    <nav aria-label="Mobile">
+      <a href="#portfolio"><small>01</small>Portfolio</a>
+      <a href="#approach"><small>02</small>Approach</a>
+      <a href="#residences"><small>03</small>Residences</a>
+      <a href="#voices"><small>04</small>Voices</a>
+      <a href="#contact"><small>05</small>Enquire</a>
+    </nav>
+    <p class="menu__foot"><a href="tel:+911204567890">+91 120 456 7890</a><span>Mon – Sun, 9:30 am – 6:30 pm</span></p>
+  </div>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__inner">
+        <p class="eyebrow hero__eyebrow reveal">Residential &amp; commercial development</p>
+
+        <h1 class="hero__title" id="heroTitle">
+          <span class="ln"><span>The ground</span></span>
+          <span class="ln"><span>you build</span></span>
+          <span class="ln"><span>a life on.</span></span>
+        </h1>
+
+        <figure class="hero__fig reveal" data-parallax style="--d:420">
+          <svg class="hero__svg" viewBox="0 -36 640 726" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="h-a" x="34" y="154" width="20" height="26" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="12" height="16" class="w-c"/></pattern>
+              <pattern id="h-b" x="252" y="52" width="40" height="21" patternUnits="userSpaceOnUse"><rect x="7" y="5" width="26" height="11" class="w-i"/></pattern>
+              <pattern id="h-c" x="470" y="242" width="105" height="24" patternUnits="userSpaceOnUse"><rect x="16" y="6" width="73" height="10" class="w-c"/></pattern>
+              <pattern id="h-d" x="162" y="534" width="70" height="56" patternUnits="userSpaceOnUse"><rect x="12" y="14" width="46" height="30" class="w-p"/></pattern>
+            </defs>
+
+            <g class="ly" data-depth="0.12">
+              <rect x="30" y="150" width="160" height="540" class="b-c"/>
+              <rect x="30" y="150" width="160" height="540" fill="url(#h-a)"/>
+              <line x1="30" y1="162" x2="190" y2="162" class="l-c"/>
+              <rect x="86" y="138" width="48" height="12" class="b-c s-c"/>
+            </g>
+
+            <g class="ly" data-depth="0.3">
+              <rect x="470" y="230" width="105" height="460" class="b-p s-c"/>
+              <rect x="470" y="230" width="105" height="460" fill="url(#h-c)"/>
+              <line x1="470" y1="240" x2="575" y2="240" class="l-c"/>
+
+              <!-- window with a neighbour waving across -->
+              <g class="win">
+                <rect x="500" y="326" width="36" height="44" class="b-p s-i"/>
+                <line x1="500" y1="370" x2="536" y2="370" class="l-i w3"/>
+                <circle cx="518" cy="340" r="4" class="f-i"/>
+                <path d="M518 344V358M518 347L526 354" class="l-i"/>
+                <g class="wave wave-r"><path d="M518 347L510 340" class="l-i"/></g>
+              </g>
+              <text class="hi hi-r" x="518" y="316">hi!</text>
+
+              <!-- worker guiding the load in -->
+              <g class="crew">
+                <circle cx="547" cy="206" r="4" class="f-i"/>
+                <path d="M547 210V230M547 214L540 206M547 214L553 222" class="l-i"/>
+                <line x1="539" y1="230" x2="555" y2="230" class="l-i w3"/>
+              </g>
+
+              <!-- tower crane placing the stone block on the roof -->
+              <g class="crane">
+                <rect x="496" y="224" width="28" height="8" class="b-i"/>
+                <path d="M503 224V68M515 224V68M503 224L515 208L503 192L515 176L503 160L515 144L503 128L515 112L503 96L515 80L503 68" class="l-i"/>
+                <path d="M503 68L509 46L515 68" class="l-i"/>
+                <path d="M509 46L414 66M509 46L556 66" class="l-i thin"/>
+                <line x1="412" y1="66" x2="558" y2="66" class="l-i w3"/>
+                <rect x="544" y="68" width="14" height="12" class="b-i"/>
+                <rect x="474" y="68" width="12" height="7" class="b-i"/>
+                <rect x="479.25" y="75" width="1.5" height="319" class="b-i crane__cable"/>
+                <g class="crane__hook">
+                  <rect x="477" y="210" width="6" height="5" class="b-i"/>
+                  <rect x="472" y="214" width="26" height="16" class="b-p s-i"/>
+                  <path d="M476 230L492 214M472 222H498" class="l-i thin"/>
+                </g>
+              </g>
+            </g>
+
+            <g class="ly" data-depth="0.2">
+              <rect x="240" y="40" width="190" height="650" class="b-p s-i"/>
+              <rect x="240" y="40" width="190" height="650" fill="url(#h-b)"/>
+              <line x1="240" y1="50" x2="430" y2="50" class="l-i"/>
+              <path d="M234 175H436M234 301H436M234 427H436M234 553H436" class="l-i thin"/>
+              <rect x="286" y="26" width="60" height="14" class="b-p s-i"/>
+              <line x1="335" y1="26" x2="335" y2="0" class="l-i"/>
+              <circle cx="335" cy="0" r="2.5" class="f-i"/>
+              <g class="lights">
+                <rect x="259" y="99" width="26" height="11" style="--d:.9s"/>
+                <rect x="339" y="120" width="26" height="11" style="--d:2.4s"/>
+                <rect x="299" y="162" width="26" height="11" style="--d:1.6s"/>
+                <rect x="379" y="183" width="26" height="11" style="--d:3.3s"/>
+                <rect x="259" y="225" width="26" height="11" style="--d:2.1s"/>
+                <rect x="339" y="267" width="26" height="11" style="--d:3.9s"/>
+                <rect x="299" y="309" width="26" height="11" style="--d:1.2s"/>
+                <rect x="259" y="372" width="26" height="11" style="--d:4.4s"/>
+                <rect x="339" y="393" width="26" height="11" style="--d:1.9s"/>
+                <rect x="299" y="456" width="26" height="11" style="--d:3.1s"/>
+                <rect x="379" y="498" width="26" height="11" style="--d:4.9s"/>
+              </g>
+
+              <!-- window with a neighbour waving back -->
+              <g class="win">
+                <rect x="376" y="326" width="36" height="44" class="b-p s-i"/>
+                <line x1="376" y1="370" x2="412" y2="370" class="l-i w3"/>
+                <circle cx="394" cy="340" r="4" class="f-i"/>
+                <path d="M394 344V358M394 347L386 354" class="l-i"/>
+                <g class="wave wave-l"><path d="M394 347L402 340" class="l-i"/></g>
+              </g>
+              <text class="hi hi-l" x="394" y="316">hi!</text>
+            </g>
+
+            <g>
+              <rect x="150" y="520" width="440" height="170" class="b-i"/>
+              <rect x="150" y="520" width="440" height="170" fill="url(#h-d)"/>
+              <line x1="156" y1="527" x2="584" y2="527" class="l-p thin"/>
+              <rect x="314" y="604" width="46" height="86" class="b-p"/>
+              <line x1="337" y1="604" x2="337" y2="690" class="l-i thin"/>
+              <line x1="296" y1="598" x2="378" y2="598" class="l-p w3"/>
+              <circle cx="440" cy="654" r="4.5" class="f-p"/>
+              <path d="M440 658.5V678M440 678L435 690M440 678L445 690M434 664H446" class="l-p"/>
+            </g>
+
+            <g class="ly" data-depth="1">
+              <circle cx="104" cy="652" r="24" class="s-i"/>
+              <line x1="104" y1="676" x2="104" y2="690" class="l-i"/>
+              <circle cx="214" cy="668" r="14" class="s-i"/>
+              <line x1="214" y1="682" x2="214" y2="690" class="l-i"/>
+              <circle cx="612" cy="664" r="18" class="s-i"/>
+              <line x1="612" y1="682" x2="612" y2="690" class="l-i"/>
+            </g>
+
+            <!-- the two neighbours calling across the gap -->
+            <path class="chat" d="M414 350Q456 331 498 350"/>
+
+            <g class="dims">
+              <path d="M616 40V690M610 40H622M610 690H622" class="l-c"/>
+              <text transform="rotate(-90 604 365)" x="604" y="365">G + 32</text>
+              <path d="M240 -18H430M240 -24V-12M430 -24V-12" class="l-c"/>
+              <text x="335" y="-26">58 m</text>
+            </g>
+
+            <g class="note">
+              <path d="M150 106C196 100 212 118 236 148" class="leader"/>
+              <text x="40" y="104">south light,</text>
+              <text x="58" y="138">all day</text>
+            </g>
+          </svg>
+        </figure>
+
+        <p class="hero__lead reveal" style="--d:560">Mahagun develops homes, workspaces and retail addresses planned for the long view — land chosen with care, light and air designed in, and delivery kept to the date we promise.</p>
+
+        <div class="hero__cta reveal" style="--d:700">
+          <a class="btn btn--ink" href="#portfolio">View the portfolio</a>
+          <a class="btn btn--ghost" href="#contact">Book a site visit</a>
+        </div>
+      </div>
+
+      <div class="hero__meta">
+        <span class="hero__scroll"><i aria-hidden="true"></i>Scroll</span>
+        <span class="hero__dim"><i aria-hidden="true"></i><span>Fig. 01 — South elevation, Mahagun Aster</span><i aria-hidden="true"></i></span>
+        <span class="hero__north"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1L9.5 10L6 8L2.5 10Z"/></svg>North</span>
+      </div>
+    </section>
+
+    <!-- ================= NUMBERS ================= -->
+    <section class="stats" aria-label="Mahagun in numbers">
+      <div class="stats__grid">
+        <div class="stat"><span class="stat__n"><b data-count="40">0</b><i>+</i></span><span class="stat__l">Projects delivered</span></div>
+        <div class="stat"><span class="stat__n"><b data-count="12000">0</b><i>+</i></span><span class="stat__l">Homes handed over</span></div>
+        <div class="stat"><span class="stat__n"><b data-count="8.4" data-decimals="1">0</b><i>mn</i></span><span class="stat__l">Sq ft built</span></div>
+        <div class="stat"><span class="stat__n"><b data-count="92">0</b><i>%</i></span><span class="stat__l">Repeat &amp; referral buyers</span></div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section class="sec" id="portfolio" aria-labelledby="portfolioTitle">
+      <header class="sec__head">
+        <p class="eyebrow">01 — Portfolio</p>
+        <h2 class="sec__title" id="portfolioTitle"><span>Selected addresses.</span><i class="rule" aria-hidden="true"></i></h2>
+        <p class="sec__lead">Four residences and one workplace currently welcoming buyers. Each is planned as a neighbourhood first and a building second.</p>
+      </header>
+
+      <ul class="plist" data-preview>
+        <li class="reveal">
+          <a class="prow" href="#contact" data-project="Mahagun Aster" data-fig="aster">
+            <span class="prow__fig" aria-hidden="true"><svg viewBox="0 0 320 220"><use href="#fig-aster"/></svg></span>
+            <span class="prow__idx">01</span>
+            <span class="prow__name">Mahagun Aster</span>
+            <span class="prow__meta"><span>Towers · 3 &amp; 4 BHK</span><span>Sector 78, Noida</span></span>
+            <span class="prow__status">Possession 2027</span>
+            <span class="prow__arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+        </li>
+        <li class="reveal" style="--d:80">
+          <a class="prow" href="#contact" data-project="Mahagun Solace" data-fig="solace">
+            <span class="prow__fig" aria-hidden="true"><svg viewBox="0 0 320 220"><use href="#fig-solace"/></svg></span>
+            <span class="prow__idx">02</span>
+            <span class="prow__name">Mahagun Solace</span>
+            <span class="prow__meta"><span>Low-rise · 2 &amp; 3 BHK</span><span>Indirapuram, Ghaziabad</span></span>
+            <span class="prow__status is-ready">Ready to move in</span>
+            <span class="prow__arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+        </li>
+        <li class="reveal" style="--d:160">
+          <a class="prow" href="#contact" data-project="Mahagun Cedar Lane" data-fig="cedar">
+            <span class="prow__fig" aria-hidden="true"><svg viewBox="0 0 320 220"><use href="#fig-cedar"/></svg></span>
+            <span class="prow__idx">03</span>
+            <span class="prow__name">Mahagun Cedar Lane</span>
+            <span class="prow__meta"><span>Villas · 4 &amp; 5 BHK</span><span>Greater Noida West</span></span>
+            <span class="prow__status">New launch</span>
+            <span class="prow__arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+        </li>
+        <li class="reveal" style="--d:240">
+          <a class="prow" href="#contact" data-project="Mahagun Assembly" data-fig="assembly">
+            <span class="prow__fig" aria-hidden="true"><svg viewBox="0 0 320 220"><use href="#fig-assembly"/></svg></span>
+            <span class="prow__idx">04</span>
+            <span class="prow__name">Mahagun Assembly</span>
+            <span class="prow__meta"><span>Commercial · Retail &amp; offices</span><span>Sector 125, Noida</span></span>
+            <span class="prow__status is-ready">Leasing now</span>
+            <span class="prow__arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="pfloat" aria-hidden="true" data-pfloat>
+        <div class="pfloat__in">
+          <svg viewBox="0 0 320 220" data-fig="aster"><use href="#fig-aster"/></svg>
+          <svg viewBox="0 0 320 220" data-fig="solace"><use href="#fig-solace"/></svg>
+          <svg viewBox="0 0 320 220" data-fig="cedar"><use href="#fig-cedar"/></svg>
+          <svg viewBox="0 0 320 220" data-fig="assembly"><use href="#fig-assembly"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= APPROACH ================= -->
+    <section class="sec sec--cement" id="approach" aria-labelledby="approachTitle">
+      <div class="approach">
+        <div class="approach__intro">
+          <p class="eyebrow">02 — Approach</p>
+          <h2 class="sec__title sec__title--stack" id="approachTitle">Built with the <em class="hand">long view</em>.</h2>
+          <p class="approach__lead">A home is the longest purchase most people ever make. We plan, build and hold with that timescale in mind, and we publish the numbers that let you check.</p>
+        </div>
+
+        <ol class="principles">
+          <li class="principle reveal">
+            <span class="principle__n" aria-hidden="true">01</span>
+            <div><h3>Land before plans</h3><p>We buy for the neighbourhood a site will become, not the one it is today — schools, transit, shade trees and the walk to the market.</p></div>
+          </li>
+          <li class="principle reveal" style="--d:80">
+            <span class="principle__n" aria-hidden="true">02</span>
+            <div><h3>Light is a material</h3><p>Every residence is oriented first for sun and cross-ventilation, then for the plan. No living room at Mahagun faces a wall.</p></div>
+          </li>
+          <li class="principle reveal" style="--d:160">
+            <span class="principle__n" aria-hidden="true">03</span>
+            <div><h3>The date is the date</h3><p>Construction schedules are shared with buyers and reported against honestly, every quarter, whether the news is good or not.</p></div>
+          </li>
+          <li class="principle reveal" style="--d:240">
+            <span class="principle__n" aria-hidden="true">04</span>
+            <div><h3>Handover is the beginning</h3><p>Our facilities team stays on for the life of the building. Maintenance is kept in-house, which is why the oldest projects still look new.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= RESIDENCES ================= -->
+    <section class="sec sec--dark" id="residences" aria-labelledby="resTitle">
+      <header class="sec__head">
+        <p class="eyebrow">03 — Residences</p>
+        <h2 class="sec__title" id="resTitle"><span>1,850 sq ft, planned around light.</span><i class="rule" aria-hidden="true"></i></h2>
+        <p class="sec__lead">A typical 3 BHK at Mahagun Aster. Three sides open, the living room on the south corner, and a balcony wide enough to sit out on.</p>
+      </header>
+
+      <div class="plan" data-plan>
+        <figure class="plan__fig reveal">
+          <svg class="plan__svg" viewBox="-8 -14 456 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="planTitle planDesc">
+          <title id="planTitle">Floor plan of a 3 BHK residence</title>
+          <desc id="planDesc">Plan with living, dining, kitchen, three bedrooms, three bathrooms, two balconies, utility and walk-in. Hover or focus a room to highlight it.</desc>
+          <g class="plan__grid">
+          <line x1="44" y1="32.0" x2="44" y2="440.0"/>
+          <circle cx="44" cy="8.0" r="9"/>
+          <text x="44" y="11.0">A</text>
+          <line x1="176.0" y1="32.0" x2="176.0" y2="440.0"/>
+          <circle cx="176.0" cy="8.0" r="9"/>
+          <text x="176.0" y="11.0">B</text>
+          <line x1="224.0" y1="32.0" x2="224.0" y2="440.0"/>
+          <circle cx="224.0" cy="8.0" r="9"/>
+          <text x="224.0" y="11.0">C</text>
+          <line x1="340" y1="32.0" x2="340" y2="440.0"/>
+          <circle cx="340" cy="8.0" r="9"/>
+          <text x="340" y="11.0">D</text>
+          <line x1="396" y1="32.0" x2="396" y2="440.0"/>
+          <circle cx="396" cy="8.0" r="9"/>
+          <text x="396" y="11.0">E</text>
+          <line x1="32.0" y1="44" x2="408.0" y2="44"/>
+          <circle cx="8.0" cy="44" r="9"/>
+          <text x="8.0" y="47">1</text>
+          <line x1="32.0" y1="152.0" x2="408.0" y2="152.0"/>
+          <circle cx="8.0" cy="152.0" r="9"/>
+          <text x="8.0" y="155.0">2</text>
+          <line x1="32.0" y1="264.0" x2="408.0" y2="264.0"/>
+          <circle cx="8.0" cy="264.0" r="9"/>
+          <text x="8.0" y="267.0">3</text>
+          <line x1="32.0" y1="368.0" x2="408.0" y2="368.0"/>
+          <circle cx="8.0" cy="368.0" r="9"/>
+          <text x="8.0" y="371.0">4</text>
+          <line x1="32.0" y1="428" x2="408.0" y2="428"/>
+          <circle cx="8.0" cy="428" r="9"/>
+          <text x="8.0" y="431">5</text>
+          </g>
+          <g class="plan__walls">
+          <rect x="44" y="44" width="352" height="8"/>
+          <rect x="44" y="44" width="8" height="320"/>
+          <rect x="388" y="44" width="8" height="384"/>
+          <rect x="180" y="420" width="40" height="8"/>
+          <rect x="124" y="52" width="8" height="96"/>
+          <rect x="172" y="52" width="8" height="368"/>
+          <rect x="220" y="52" width="8" height="368"/>
+          <rect x="332" y="52" width="8" height="104"/>
+          <rect x="340" y="156" width="8" height="104"/>
+          <rect x="340" y="260" width="8" height="104"/>
+          <rect x="44" y="148" width="136" height="8"/>
+          <rect x="44" y="276" width="136" height="8"/>
+          <rect x="44" y="356" width="136" height="8"/>
+          <rect x="220" y="156" width="168" height="8"/>
+          <rect x="340" y="108" width="48" height="8"/>
+          <rect x="220" y="260" width="168" height="8"/>
+          <rect x="220" y="364" width="168" height="8"/>
+          <line class="rail" x1="48.0" y1="364" x2="48.0" y2="424.0"/>
+          <line class="rail" x1="48.0" y1="424.0" x2="180" y2="424.0"/>
+          <line class="rail" x1="220" y1="424.0" x2="392.0" y2="424.0"/>
+          </g>
+          <g class="plan__cut">
+          <rect x="76" y="146.0" width="24" height="12.0"/>
+          <rect x="122.0" y="76" width="12.0" height="24"/>
+          <rect x="170.0" y="204" width="12.0" height="24"/>
+          <rect x="170.0" y="308" width="12.0" height="24"/>
+          <rect x="218.0" y="84" width="12.0" height="24"/>
+          <rect x="330.0" y="68" width="12.0" height="20.0"/>
+          <rect x="330.0" y="124" width="12.0" height="24"/>
+          <rect x="218.0" y="196" width="12.0" height="24"/>
+          <rect x="338.0" y="180" width="12.0" height="20.0"/>
+          <rect x="218.0" y="300" width="12.0" height="24"/>
+          <rect x="338.0" y="284" width="12.0" height="20.0"/>
+          <rect x="76" y="354.0" width="64" height="12.0"/>
+          <rect x="260" y="362.0" width="64" height="12.0"/>
+          <rect x="188" y="418.0" width="24" height="12.0"/>
+          <rect x="68" y="42.0" width="40" height="12.0"/>
+          <rect x="252" y="42.0" width="64" height="12.0"/>
+          <rect x="356" y="42.0" width="20.0" height="12.0"/>
+          <rect x="42.0" y="188" width="12.0" height="56"/>
+          <rect x="42.0" y="300" width="12.0" height="40"/>
+          <rect x="386.0" y="188" width="12.0" height="48"/>
+          <rect x="386.0" y="292" width="12.0" height="48"/>
+          </g>
+          <g class="plan__window">
+          <line x1="68" y1="44" x2="108" y2="44"/>
+          <line x1="68" y1="52" x2="108" y2="52"/>
+          <line class="glass" x1="68" y1="48.0" x2="108" y2="48.0"/>
+          <line x1="252" y1="44" x2="316" y2="44"/>
+          <line x1="252" y1="52" x2="316" y2="52"/>
+          <line class="glass" x1="252" y1="48.0" x2="316" y2="48.0"/>
+          <line x1="356" y1="44" x2="376.0" y2="44"/>
+          <line x1="356" y1="52" x2="376.0" y2="52"/>
+          <line class="glass" x1="356" y1="48.0" x2="376.0" y2="48.0"/>
+          <line x1="44" y1="188" x2="44" y2="244"/>
+          <line x1="52" y1="188" x2="52" y2="244"/>
+          <line class="glass" x1="48.0" y1="188" x2="48.0" y2="244"/>
+          <line x1="44" y1="300" x2="44" y2="340"/>
+          <line x1="52" y1="300" x2="52" y2="340"/>
+          <line class="glass" x1="48.0" y1="300" x2="48.0" y2="340"/>
+          <line x1="388" y1="188" x2="388" y2="236"/>
+          <line x1="396" y1="188" x2="396" y2="236"/>
+          <line class="glass" x1="392.0" y1="188" x2="392.0" y2="236"/>
+          <line x1="388" y1="292" x2="388" y2="340"/>
+          <line x1="396" y1="292" x2="396" y2="340"/>
+          <line class="glass" x1="392.0" y1="292" x2="392.0" y2="340"/>
+          </g>
+          <g class="plan__door">
+          <line class="leaf" x1="76" y1="152.0" x2="76" y2="176.0"/>
+          <path class="swing" d="M76 176.0 A24 24 0 0 0 100 152.0"/>
+          <line class="leaf" x1="128.0" y1="76" x2="104.0" y2="76"/>
+          <path class="swing" d="M104.0 76 A24 24 0 0 0 128.0 100"/>
+          <line class="leaf" x1="176.0" y1="228" x2="152.0" y2="228"/>
+          <path class="swing" d="M152.0 228 A24 24 0 0 1 176.0 204"/>
+          <line class="leaf" x1="176.0" y1="332" x2="152.0" y2="332"/>
+          <path class="swing" d="M152.0 332 A24 24 0 0 1 176.0 308"/>
+          <line class="leaf" x1="224.0" y1="84" x2="248.0" y2="84"/>
+          <path class="swing" d="M248.0 84 A24 24 0 0 1 224.0 108"/>
+          <line class="leaf" x1="336.0" y1="68" x2="356.0" y2="68"/>
+          <path class="swing" d="M356.0 68 A20.0 20.0 0 0 1 336.0 88.0"/>
+          <line class="leaf" x1="224.0" y1="220" x2="248.0" y2="220"/>
+          <path class="swing" d="M248.0 220 A24 24 0 0 0 224.0 196"/>
+          <line class="leaf" x1="344.0" y1="200.0" x2="364.0" y2="200.0"/>
+          <path class="swing" d="M364.0 200.0 A20.0 20.0 0 0 0 344.0 180"/>
+          <line class="leaf" x1="224.0" y1="324" x2="248.0" y2="324"/>
+          <path class="swing" d="M248.0 324 A24 24 0 0 0 224.0 300"/>
+          <line class="leaf" x1="344.0" y1="284" x2="364.0" y2="284"/>
+          <path class="swing" d="M364.0 284 A20.0 20.0 0 0 1 344.0 304.0"/>
+          <line x1="76" y1="357.6" x2="111.2" y2="357.6"/>
+          <line x1="104.8" y1="362.4" x2="140" y2="362.4"/>
+          <line x1="260" y1="365.6" x2="295.2" y2="365.6"/>
+          <line x1="288.8" y1="370.4" x2="324" y2="370.4"/>
+          <line class="leaf main" x1="188" y1="424.0" x2="188" y2="400.0"/>
+          <path class="swing" d="M188 400.0 A24 24 0 0 1 212 424.0"/>
+          </g>
+          <g class="plan__furniture">
+          <rect x="52" y="52" width="72" height="14.4"/>
+          <rect x="52" y="52" width="14.4" height="56"/>
+          <rect class="thin" x="69.6" y="54.8" width="12.8" height="8.8"/>
+          <circle class="thin" cx="93.6" cy="56.4" r="3.04"/>
+          <circle class="thin" cx="104.8" cy="56.4" r="3.04"/>
+          <circle class="thin" cx="93.6" cy="63.2" r="3.04"/>
+          <circle class="thin" cx="104.8" cy="63.2" r="3.04"/>
+          <rect x="134.4" y="54.4" width="16" height="16"/>
+          <circle class="thin" cx="142.4" cy="62.4" r="5.6"/>
+          <rect class="thin" x="132" y="76" width="10.4" height="64"/>
+          <rect class="thin dash" x="72.0" y="180" width="84.0" height="80"/>
+          <rect x="60" y="183.2" width="22.4" height="68.8"/>
+          <rect x="82.4" y="229.6" width="36.0" height="22.4"/>
+          <circle cx="109.6" cy="205.6" r="10.4"/>
+          <rect x="157.6" y="173.6" width="12.0" height="28.8"/>
+          <rect x="80.0" y="300" width="60.0" height="32"/>
+          <rect class="thin" x="82.0" y="289.6" width="8.8" height="8.8"/>
+          <rect class="thin" x="82.0" y="333.6" width="8.8" height="8.8"/>
+          <rect class="thin" x="105.6" y="289.6" width="8.8" height="8.8"/>
+          <rect class="thin" x="105.6" y="333.6" width="8.8" height="8.8"/>
+          <rect class="thin" x="129.2" y="289.6" width="8.8" height="8.8"/>
+          <rect class="thin" x="129.2" y="333.6" width="8.8" height="8.8"/>
+          <circle class="thin" cx="68" cy="400.0" r="8"/>
+          <circle class="thin" cx="85.6" cy="407.2" r="5.6"/>
+          <rect class="thin" x="116" y="406.4" width="40" height="11.2"/>
+          <rect class="thin dash" x="192.8" y="68" width="14.4" height="320"/>
+          <rect x="268" y="55.2" width="48" height="56"/>
+          <rect x="270.4" y="58.0" width="20.0" height="11.2"/>
+          <rect x="293.6" y="58.0" width="20.0" height="11.2"/>
+          <line x1="268" y1="73.6" x2="316" y2="73.6"/>
+          <rect x="256.8" y="55.2" width="9.6" height="11.2"/>
+          <rect x="318.4" y="55.2" width="9.6" height="11.2"/>
+          <rect x="236" y="143.2" width="64" height="10.4"/>
+          <rect x="366.4" y="53.6" width="20.0" height="19.2"/>
+          <line class="thin" x1="366.4" y1="53.6" x2="386.4" y2="72.8"/>
+          <rect x="373.6" y="80.8" width="10.4" height="7.2"/>
+          <circle cx="381.2" cy="84.4" r="3.36"/>
+          <rect x="356.0" y="92.0" width="12.0" height="6.4"/>
+          <circle cx="362.0" cy="95.2" r="2.4"/>
+          <rect class="thin" x="341.6" y="117.6" width="44.8" height="9.6"/>
+          <line class="thin dash" x1="341.6" y1="133.6" x2="386.4" y2="133.6"/>
+          <rect x="272.0" y="168.8" width="52.0" height="56"/>
+          <rect x="274.4" y="171.6" width="22.0" height="11.2"/>
+          <rect x="299.6" y="171.6" width="22.0" height="11.2"/>
+          <line x1="272.0" y1="187.2" x2="324.0" y2="187.2"/>
+          <rect x="237.6" y="168.8" width="10.4" height="11.2"/>
+          <rect x="324" y="168.8" width="10.4" height="11.2"/>
+          <rect x="284" y="247.2" width="52.0" height="10.4"/>
+          <rect x="357.6" y="166.4" width="12.0" height="6.4"/>
+          <circle cx="363.6" cy="169.6" r="2.4"/>
+          <rect x="373.6" y="205.6" width="10.4" height="7.2"/>
+          <circle cx="381.2" cy="209.2" r="3.36"/>
+          <rect x="349.6" y="232.0" width="36.8" height="26.4"/>
+          <line class="thin" x1="349.6" y1="232.0" x2="386.4" y2="258.4"/>
+          <rect x="272.0" y="272.8" width="52.0" height="56"/>
+          <rect x="274.4" y="275.6" width="22.0" height="11.2"/>
+          <rect x="299.6" y="275.6" width="22.0" height="11.2"/>
+          <line x1="272.0" y1="291.2" x2="324.0" y2="291.2"/>
+          <rect x="237.6" y="272.8" width="10.4" height="11.2"/>
+          <rect x="324" y="272.8" width="10.4" height="11.2"/>
+          <rect x="288.0" y="349.6" width="52.0" height="10.4"/>
+          <rect x="357.6" y="270.4" width="12.0" height="6.4"/>
+          <circle cx="363.6" cy="273.6" r="2.4"/>
+          <rect x="373.6" y="309.6" width="10.4" height="7.2"/>
+          <circle cx="381.2" cy="313.2" r="3.36"/>
+          <rect x="349.6" y="332.0" width="36.8" height="30.4"/>
+          <line class="thin" x1="349.6" y1="332.0" x2="386.4" y2="362.4"/>
+          <circle cx="284" cy="396" r="7.2"/>
+          <circle class="thin" cx="266.4" cy="396" r="5.6"/>
+          <circle class="thin" cx="301.6" cy="396" r="5.6"/>
+          <circle class="thin" cx="364" cy="400.0" r="8"/>
+          </g>
+          <g class="plan__rooms">
+          <g class="room" data-room="kitchen">
+          <rect class="room__hit" x="52" y="52" width="72" height="96"/>
+          <text class="room__name" x="88.0" y="128.0">Kitchen</text>
+          <text class="room__area" x="88.0" y="140.8">108 sq ft</text>
+          </g>
+          <g class="room" data-room="utility">
+          <rect class="room__hit" x="132" y="52" width="40" height="96"/>
+          <text class="room__name" x="157.6" y="128.8">Utility</text>
+          </g>
+          <g class="room" data-room="living">
+          <rect class="room__hit" x="52" y="156" width="120" height="120"/>
+          <text class="room__name" x="134.4" y="239.2">Living</text>
+          <text class="room__area" x="134.4" y="252.0">225 sq ft</text>
+          </g>
+          <g class="room" data-room="dining">
+          <rect class="room__hit" x="52" y="284" width="120" height="72"/>
+          <text class="room__name" x="156.0" y="299.2">Dining</text>
+          <text class="room__area" x="156.0" y="312.0">135 sq ft</text>
+          </g>
+          <g class="room" data-room="balcony">
+          <rect class="room__hit" x="52" y="364" width="120" height="56"/>
+          <text class="room__name" x="112.0" y="389.6">Balcony</text>
+          <text class="room__area" x="112.0" y="402.4">105 sq ft</text>
+          </g>
+          <g class="room" data-room="passage">
+          <rect class="room__hit" x="180" y="52" width="40" height="368"/>
+          <text class="room__name" x="200.0" y="332.0">Passage</text>
+          </g>
+          <g class="room" data-room="master">
+          <rect class="room__hit" x="228" y="52" width="104" height="104"/>
+          <text class="room__name" x="254.4" y="128.0">Master bedroom</text>
+          <text class="room__area" x="254.4" y="140.8">169 sq ft</text>
+          </g>
+          <g class="room" data-room="mbath">
+          <rect class="room__hit" x="340" y="52" width="48" height="56"/>
+          <text class="room__name" x="356.0" y="61.6">Bath</text>
+          </g>
+          <g class="room" data-room="walkin">
+          <rect class="room__hit" x="340" y="116" width="48" height="40"/>
+          <text class="room__name" x="364.0" y="144.8">Walk-in</text>
+          </g>
+          <g class="room" data-room="bed2">
+          <rect class="room__hit" x="228" y="164" width="112" height="96"/>
+          <text class="room__name" x="255.2" y="237.6">Bedroom 2</text>
+          <text class="room__area" x="255.2" y="250.4">168 sq ft</text>
+          </g>
+          <g class="room" data-room="bath2">
+          <rect class="room__hit" x="348" y="164" width="40" height="96"/>
+          <text class="room__name" x="368.0" y="224.8">Bath 2</text>
+          </g>
+          <g class="room" data-room="bed3">
+          <rect class="room__hit" x="228" y="268" width="112" height="96"/>
+          <text class="room__name" x="255.2" y="339.2">Bedroom 3</text>
+          <text class="room__area" x="255.2" y="352.0">168 sq ft</text>
+          </g>
+          <g class="room" data-room="bath3">
+          <rect class="room__hit" x="348" y="268" width="40" height="96"/>
+          <text class="room__name" x="368.0" y="324.0">Bath 3</text>
+          </g>
+          <g class="room" data-room="balcony2">
+          <rect class="room__hit" x="228" y="372" width="160" height="48"/>
+          <text class="room__name" x="324.0" y="396.0">Balcony 2</text>
+          <text class="room__area" x="324.0" y="408.8">120 sq ft</text>
+          </g>
+          </g>
+          <g class="plan__notes">
+          <g transform="translate(422.4 61.6)"><path d="M0 9 L6 -9 L0 -4.5 L-6 -9 Z" class="north"/><text y="26">N</text></g>
+          <path class="enter" d="M200.0 472.8 L200.0 439.2"/>
+          <path class="enter" d="M186.4 452.8 L200.0 439.2 L213.6 452.8"/>
+          <text class="note" x="210.4" y="469.6">Entrance</text>
+          <rect class="scale" x="52" y="468" width="32" height="3"/>
+          <rect class="scale hollow" x="84" y="468" width="32" height="3"/>
+          <text class="note" x="52" y="462.4">0</text>
+          <text class="note end" x="116" y="462.4">8 ft</text>
+          </g>
+          </svg>
+          <figcaption class="plan__cap"><span>Drawing A-101 · Typical floor · Scale 1 : 100</span><span>Carpet area 1,680 sq ft</span></figcaption>
+        </figure>
+
+        <div class="plan__side">
+          <ul class="rooms">
+            <li data-room="living"><button type="button" data-room="living"><span>Living</span><small>15 × 15 ft</small><b>225 sq ft</b></button></li>
+            <li data-room="dining"><button type="button" data-room="dining"><span>Dining</span><small>15 × 9 ft</small><b>135 sq ft</b></button></li>
+            <li data-room="kitchen"><button type="button" data-room="kitchen"><span>Kitchen</span><small>9 × 12 ft</small><b>108 sq ft</b></button></li>
+            <li data-room="utility"><button type="button" data-room="utility"><span>Utility</span><small></small><b>60 sq ft</b></button></li>
+            <li data-room="master"><button type="button" data-room="master"><span>Master bedroom</span><small>13 × 13 ft</small><b>169 sq ft</b></button></li>
+            <li data-room="mbath"><button type="button" data-room="mbath"><span>Master bath</span><small></small><b>42 sq ft</b></button></li>
+            <li data-room="walkin"><button type="button" data-room="walkin"><span>Walk-in</span><small></small><b>30 sq ft</b></button></li>
+            <li data-room="bed2"><button type="button" data-room="bed2"><span>Bedroom 2</span><small>14 × 12 ft</small><b>168 sq ft</b></button></li>
+            <li data-room="bath2"><button type="button" data-room="bath2"><span>Bath 2</span><small></small><b>60 sq ft</b></button></li>
+            <li data-room="bed3"><button type="button" data-room="bed3"><span>Bedroom 3</span><small>14 × 12 ft</small><b>168 sq ft</b></button></li>
+            <li data-room="bath3"><button type="button" data-room="bath3"><span>Bath 3</span><small></small><b>60 sq ft</b></button></li>
+            <li data-room="balcony"><button type="button" data-room="balcony"><span>Balcony</span><small>15 × 7 ft</small><b>105 sq ft</b></button></li>
+            <li data-room="balcony2"><button type="button" data-room="balcony2"><span>Balcony 2</span><small>20 × 6 ft</small><b>120 sq ft</b></button></li>
+          </ul>
+
+          <dl class="specs">
+            <div><dt>Bedrooms</dt><dd>3</dd></div>
+            <div><dt>Bathrooms</dt><dd>3</dd></div>
+            <div><dt>Balconies</dt><dd>2</dd></div>
+            <div><dt>Car parks</dt><dd>2</dd></div>
+          </dl>
+
+          <a class="btn btn--paper" href="#contact" data-project="Mahagun Aster">Book a site visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VOICES ================= -->
+    <section class="sec" id="voices" aria-labelledby="voicesTitle">
+      <div class="voices">
+        <p class="eyebrow">04 — Voices</p>
+        <h2 class="sr-only" id="voicesTitle">What our buyers say</h2>
+        <span class="voices__mark" aria-hidden="true">”</span>
+
+        <div class="quotes" data-slider>
+          <blockquote class="quote is-active">
+            <p>We bought off-plan in 2021 and moved in on the month they had named, three years later. I did not know that still happened in this market.</p>
+            <footer><span class="quote__sig">Ritika &amp; Anuj</span><cite>Mahagun Solace · Homeowners since 2024</cite></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>The sales team talked us out of the more expensive floor because the tower opposite would block the winter sun. That was the moment we decided to trust them.</p>
+            <footer><span class="quote__sig">Devika Nair</span><cite>Mahagun Aster · Booked 2023</cite></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>Three years after handover, the same maintenance team still picks up on the second ring. The lobby looks the way it did on day one.</p>
+            <footer><span class="quote__sig">R. S. Bedi</span><cite>Mahagun Cedar Lane · Resident since 2022</cite></footer>
+          </blockquote>
+        </div>
+
+        <div class="voices__ctl">
+          <button class="ctl" type="button" data-prev aria-label="Previous quote"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow-l"/></svg></button>
+          <span class="voices__count"><b data-count-cur>01</b><i>/</i><span>03</span></span>
+          <button class="ctl" type="button" data-next aria-label="Next quote"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENQUIRE ================= -->
+    <section class="sec sec--contact" id="contact" aria-labelledby="contactTitle">
+      <div class="contact">
+        <div class="contact__intro">
+          <p class="eyebrow">05 — Enquire</p>
+          <h2 class="sec__title sec__title--stack" id="contactTitle">Begin with a <em class="hand">conversation</em>.</h2>
+          <p class="contact__lead">Leave your details and a relationship manager will call within one working day to arrange a site visit. No pressure, and no follow-up chain.</p>
+
+          <dl class="contact__details">
+            <div><dt>Sales lounge</dt><dd>Mon – Sun, 9:30 am – 6:30 pm</dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+911204567890">+91 120 456 7890</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:sales@mahagun.example">sales@mahagun.example</a></dd></div>
+          </dl>
+        </div>
+
+        <form class="form" novalidate data-form>
+          <div class="form__fields">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" autocomplete="name" required>
+              <span class="field__err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+              <span class="field__err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="f-project">Interested in</label>
+              <div class="field__select">
+                <select id="f-project" name="project">
+                  <option>Not sure yet</option>
+                  <option>Mahagun Aster</option>
+                  <option>Mahagun Solace</option>
+                  <option>Mahagun Cedar Lane</option>
+                  <option>Mahagun Assembly</option>
+                </select>
+                <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5L6 6.5L11 1.5"/></svg>
+              </div>
+            </div>
+            <div class="field field--wide">
+              <label for="f-msg">Message <small>(optional)</small></label>
+              <textarea id="f-msg" name="message" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="form__foot">
+            <button class="btn btn--ink" type="submit" data-submit>Request a call</button>
+            <p class="form__note">We use your details only to reply to this enquiry.</p>
+          </div>
+          <p class="form__status" role="status" aria-live="polite"></p>
+
+          <div class="form__done" tabindex="-1">
+            <span class="hand">Thank you.</span>
+            <p>Your details are with us. A relationship manager will call within one working day to arrange your visit.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="ftr">
+    <div class="ftr__top">
+      <div class="ftr__brand">
+        <a class="logo logo--paper" href="#top" data-logo aria-label="Mahagun, back to top">
+          <span class="logo__word" aria-hidden="true">Mahagun</span>
+          <span class="logo__rule" aria-hidden="true"></span>
+        </a>
+        <p>Homes, workspaces and retail addresses, planned for the long view.</p>
+      </div>
+      <nav class="ftr__col" aria-label="Portfolio">
+        <h3>Portfolio</h3>
+        <a href="#portfolio">Mahagun Aster</a>
+        <a href="#portfolio">Mahagun Solace</a>
+        <a href="#portfolio">Mahagun Cedar Lane</a>
+        <a href="#portfolio">Mahagun Assembly</a>
+      </nav>
+      <nav class="ftr__col" aria-label="Company">
+        <h3>Company</h3>
+        <a href="#approach">Approach</a>
+        <a href="#residences">Residences</a>
+        <a href="#voices">Voices</a>
+        <a href="#contact">Enquire</a>
+      </nav>
+      <div class="ftr__col">
+        <h3>Contact</h3>
+        <a href="tel:+911204567890">+91 120 456 7890</a>
+        <a href="mailto:sales@mahagun.example">sales@mahagun.example</a>
+        <span>Mon – Sun, 9:30 am – 6:30 pm</span>
+      </div>
+    </div>
+
+    <div class="kinetic" data-kinetic>
+      <p class="kinetic__label" aria-hidden="true">The ground you build a life on</p>
+      <span class="kinetic__word" role="img" aria-label="Mahagun">
+        <span class="kinetic__letters" aria-hidden="true"
+          ><span class="k" style="--i:0"><span class="k__l"><span class="k__f">M</span></span></span
+          ><span class="k k--float" style="--i:1"><span class="k__l"><span class="k__f">a</span></span></span
+          ><span class="k" style="--i:2"><span class="k__l"><span class="k__f">h</span></span></span
+          ><span class="k k--float" style="--i:3"><span class="k__l"><span class="k__f">a</span></span></span
+          ><span class="k" style="--i:4"><span class="k__l"><span class="k__f">g</span></span></span
+          ><span class="k" style="--i:5"><span class="k__l"><span class="k__f">u</span></span></span
+          ><span class="k" style="--i:6"><span class="k__l"><span class="k__f">n</span></span></span></span>
+        <i class="kinetic__rule" aria-hidden="true"></i>
+      </span>
+    </div>
+
+    <div class="ftr__legal">
+      <span>© 2026 Mahagun. All rights reserved.</span>
+      <span><a href="#top">Back to top</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
